@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0f1c2e"/>
+  <rect x="110" y="50" width="180" height="200" rx="4" fill="#1a2e4a"/>
+  <rect x="130" y="70" width="60" height="100" rx="2" fill="#2a4a6b"/>
+  <rect x="210" y="70" width="60" height="100" rx="2" fill="#2a4a6b"/>
+  <circle cx="200" cy="200" r="8" fill="#c8a96e"/>
+  <text x="200" y="270" text-anchor="middle" fill="#c8a96e" font-family="sans-serif" font-size="16">P $<¤T</text>
+</svg>

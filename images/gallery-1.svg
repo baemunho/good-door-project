@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#1a2e4a"/>
+  <rect x="120" y="60" width="160" height="180" rx="4" fill="#2a4a6b"/>
+  <rect x="140" y="80" width="120" height="80" rx="2" fill="#c8a96e" opacity="0.3"/>
+  <text x="200" y="270" text-anchor="middle" fill="#c8a96e" font-family="sans-serif" font-size="16">¨ D¸</text>
+</svg>

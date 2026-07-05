@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#1a2e4a"/>
+  <rect x="125" y="45" width="150" height="210" rx="4" fill="#2a4a6b"/>
+  <rect x="140" y="60" width="55" height="90" rx="2" fill="#1a2e4a"/>
+  <rect x="205" y="60" width="55" height="90" rx="2" fill="#1a2e4a"/>
+  <circle cx="200" cy="190" r="10" fill="#c8a96e"/>
+  <text x="200" y="280" text-anchor="middle" fill="#c8a96e" font-family="sans-serif" font-size="16">©° L|</text>
+</svg>
